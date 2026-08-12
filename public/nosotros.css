@@ -1,0 +1,75 @@
+/* ==========================================
+   BLOQUE DE SEDES Y UBICACIONES
+   ========================================== */
+
+.seccion-sedes {
+  margin-top: 60px;
+  text-align: center;
+}
+
+.seccion-sedes h3 {
+  font-size: 26px;
+  font-weight: 900;
+  letter-spacing: 2px;
+  margin-bottom: 8px;
+  text-transform: uppercase;
+}
+
+.bajada-sedes {
+  font-size: 14px;
+  color: #666666;
+  margin-bottom: 30px;
+}
+
+.grid-sedes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.tarjeta-sede {
+  background-color: #ffffff;
+  border: 1px solid black;
+  padding: 30px 20px;
+  text-align: left;
+  transition: border-color 0.2s ease;
+}
+
+.tarjeta-sede:hover {
+  border-color: #000000;
+}
+
+.tarjeta-sede h4 {
+  font-size: 16px;
+  font-weight: 900;
+  letter-spacing: 1px;
+  margin: 0 0 10px 0;
+}
+
+.direccion-sede {
+  font-size: 13px;
+  color: #444444;
+  margin-bottom: 5px;
+}
+
+.horario-sede {
+  font-size: 12px;
+  color: #888888;
+  margin-bottom: 20px;
+}
+
+.btn-mapa {
+  display: inline-block;
+  padding: 10px 16px;
+  background-color: #000000;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  transition: background-color 0.2s ease;
+}
+
+.btn-mapa:hover {
+  background-color: #333333;
+}
